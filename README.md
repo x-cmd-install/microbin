@@ -38,22 +38,22 @@ Total: **9,651** lines of code across **47** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,650 · **Forks**: 332 · **Open issues**: 224 · **Contributors**: 45
+- **Stars**: 4,650 · **Forks**: 333 · **Open issues**: 224 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 79 · **Open PRs**: 22 · **Closed issues**: 141 · **Open issues**: 83 · **Commits**: 362
+- **Releases**: 7 · **Merged PRs**: 79 · **Open PRs**: 23 · **Closed issues**: 141 · **Open issues**: 83 · **Commits**: 362
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 3 | 0 | 3 | 0 |
-| 90d | 2026-08-30 | 0 | 0 | 4 | 0 | 4 | 1 |
-| last180d | 2026-06-01 | 0 | 0 | 11 | 0 | 11 | 1 |
-| 360d | 2025-12-03 | 3 | 19 | 14 | 9 | 25 | 51 |
-| last720d | 2024-12-08 | 3 | 19 | 15 | 15 | 28 | 84 |
+| 30d | 2026-10-30 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 4 | 0 | 3 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 5 | 0 | 4 | 1 |
+| last180d | 2026-06-02 | 0 | 0 | 11 | 0 | 11 | 1 |
+| 360d | 2025-12-04 | 3 | 19 | 15 | 9 | 25 | 51 |
+| last720d | 2024-12-09 | 3 | 19 | 16 | 15 | 28 | 84 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for microbin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:33:43Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:01:25Z._
