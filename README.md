@@ -48,12 +48,12 @@ Total: **9,651** lines of code across **47** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 3 | 0 | 2 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 4 | 0 | 3 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 8 | 0 | 9 | 1 |
-| 360d | 2025-12-29 | 3 | 19 | 15 | 9 | 25 | 51 |
-| last720d | 2025-01-03 | 3 | 19 | 16 | 15 | 28 | 84 |
+| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 4 | 0 | 3 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 8 | 0 | 9 | 1 |
+| 360d | 2025-12-30 | 3 | 19 | 15 | 9 | 25 | 51 |
+| last720d | 2025-01-04 | 3 | 19 | 16 | 15 | 28 | 84 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for microbin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:51:42Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:10:22Z._
