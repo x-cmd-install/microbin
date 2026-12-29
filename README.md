@@ -14,15 +14,15 @@ x install microbin
 
 ## Code insight
 
-Total: **9,651** lines of code across **47** files in the top 5 languages.
+Total: **12,511** lines of code across **77** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,455 | 187 | 534 | 28 |
-| JavaScript | 3,375 | 79 | 180 | 3 |
-| Html | 1,390 | 6 | 93 | 13 |
+| Rust | 6,700 | 181 | 1,009 | 55 |
+| JavaScript | 2,975 | 35 | 26 | 5 |
+| Html | 1,396 | 7 | 95 | 14 |
 | Css | 1,273 | 5 | 211 | 2 |
-| Toml | 65 | 2 | 8 | 1 |
+| Toml | 72 | 5 | 10 | 1 |
 
 ## Source
 
@@ -32,43 +32,43 @@ Total: **9,651** lines of code across **47** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.1.4` (2026-01-10)
-- **Last commit**: 2026-09-08
+- **Latest**: `v2.2.0` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 4,689 · **Forks**: 337 · **Open issues**: 224 · **Contributors**: 45
+- **Stars**: 4,688 · **Forks**: 339 · **Open issues**: 224 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 79 · **Open PRs**: 23 · **Closed issues**: 141 · **Open issues**: 83 · **Commits**: 362
+- **Releases**: 8 · **Merged PRs**: 81 · **Open PRs**: 24 · **Closed issues**: 152 · **Open issues**: 72 · **Commits**: 392
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 4 | 0 | 3 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 8 | 0 | 8 | 1 |
-| 360d | 2026-01-02 | 3 | 19 | 15 | 9 | 25 | 51 |
-| last720d | 2025-01-07 | 3 | 19 | 16 | 14 | 28 | 84 |
+| 30d | 2026-11-29 | 1 | 2 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 2 | 4 | 1 | 0 | 0 |
+| 90d | 2026-09-30 | 1 | 2 | 5 | 3 | 0 | 0 |
+| last180d | 2026-07-02 | 1 | 2 | 9 | 4 | 4 | 0 |
+| 360d | 2026-01-03 | 4 | 21 | 16 | 19 | 15 | 0 |
+| last720d | 2025-01-08 | 4 | 21 | 17 | 24 | 18 | 114 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [microbin-v2.1.0-aarch64-apple-darwin.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
-| [microbin-v2.1.0-aarch64-pc-windows-msvc.zip](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-aarch64-pc-windows-msvc.zip) | 3.8 MiB | `native/win/arm64` |
-| [microbin-v2.1.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-aarch64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/arm64/musl` |
-| [microbin-v2.1.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-arm-unknown-linux-musleabihf.tar.gz) | 5.6 MiB | `native/linux/arm/musl` |
-| [microbin-v2.1.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-armv7-unknown-linux-musleabihf.tar.gz) | 5.4 MiB | `native/linux/arm/musl` |
-| [microbin-v2.1.0-i686-pc-windows-msvc.zip](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-i686-pc-windows-msvc.zip) | 3.9 MiB | `native/win/x64` |
-| [microbin-v2.1.0-i686-unknown-linux-musl.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-i686-unknown-linux-musl.tar.gz) | 6.1 MiB | `native/linux/x86/musl` |
-| [microbin-v2.1.0-x86_64-apple-darwin.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
-| [microbin-v2.1.0-x86_64-pc-windows-msvc.zip](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-x86_64-pc-windows-msvc.zip) | 4.3 MiB | `native/win/x64` |
-| [microbin-v2.1.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.1.0/microbin-v2.1.0-x86_64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/x64/musl` |
+| [microbin-v2.2.0-aarch64-apple-darwin.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-apple-darwin.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
+| [microbin-v2.2.0-aarch64-pc-windows-msvc.zip](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-pc-windows-msvc.zip) | 3.9 MiB | `native/win/arm64` |
+| [microbin-v2.2.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-unknown-linux-musl.tar.gz) | 6.5 MiB | `native/linux/arm64/musl` |
+| [microbin-v2.2.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-arm-unknown-linux-musleabihf.tar.gz) | 5.8 MiB | `native/linux/arm/musl` |
+| [microbin-v2.2.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-armv7-unknown-linux-musleabihf.tar.gz) | 5.6 MiB | `native/linux/arm/musl` |
+| [microbin-v2.2.0-i686-pc-windows-msvc.zip](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-i686-pc-windows-msvc.zip) | 4.0 MiB | `native/win/x64` |
+| [microbin-v2.2.0-i686-unknown-linux-musl.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-i686-unknown-linux-musl.tar.gz) | 6.4 MiB | `native/linux/x86/musl` |
+| [microbin-v2.2.0-x86_64-apple-darwin.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [microbin-v2.2.0-x86_64-pc-windows-msvc.zip](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-pc-windows-msvc.zip) | 4.4 MiB | `native/win/x64` |
+| [microbin-v2.2.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-unknown-linux-musl.tar.gz) | 6.5 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for microbin lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:55Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:08:32Z._
