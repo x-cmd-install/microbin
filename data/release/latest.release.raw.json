@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6823776,
       "digest": "sha256:1ed590752acaa6f6e10e78e7df8142aadb3787f707a73c22433770ab3cdb8f39",
-      "download_count": 18,
+      "download_count": 26,
       "created_at": "2026-12-28T13:16:55Z",
       "updated_at": "2026-12-28T13:17:06Z",
       "browser_download_url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6123914,
       "digest": "sha256:b14674cefd9b5ebe6549866f55c6bd67e77d7d7a3b5dcdc4705fcf6cc961ea5f",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-12-28T13:16:43Z",
       "updated_at": "2026-12-28T13:16:44Z",
       "browser_download_url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-arm-unknown-linux-musleabihf.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5879645,
       "digest": "sha256:afcf320c909a7c5a7366cc5eb3b66bbdbaaeecde667e9ae2b0e9dd99e41d00ec",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-28T13:15:22Z",
       "updated_at": "2026-12-28T13:15:32Z",
       "browser_download_url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-armv7-unknown-linux-musleabihf.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6721767,
       "digest": "sha256:8570fae37f1d2efc1d4d367a23dbb6d6e74b04ade4b3c6dab59c2ab581439c67",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-28T13:15:45Z",
       "updated_at": "2026-12-28T13:15:48Z",
       "browser_download_url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-i686-unknown-linux-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4616492,
       "digest": "sha256:afab237aeb71d6a4a44c9529d79964dccd6143aa2cbf543b96ffd354c9fc9bc4",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-28T13:24:50Z",
       "updated_at": "2026-12-28T13:24:51Z",
       "browser_download_url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 6850729,
       "digest": "sha256:ac605b805f6d35467200d0448171f2a7bfb68718b29b145470e5bb5121ac9679",
-      "download_count": 66,
+      "download_count": 75,
       "created_at": "2026-12-28T13:15:40Z",
       "updated_at": "2026-12-28T13:15:42Z",
       "browser_download_url": "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-unknown-linux-musl.tar.gz"
